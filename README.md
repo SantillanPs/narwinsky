@@ -1,4 +1,4 @@
-# flutter_application_1
+# NARWINSKY
 
 A new Flutter project.
 
